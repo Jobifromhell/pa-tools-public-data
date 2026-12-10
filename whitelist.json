@@ -9,57 +9,50 @@
     },
     {
       "device_id": "3C505C16-09F1-459B-AB2E-8647AE9B8127",
-      "email": "zmoudres@hotmail.com",
-      "name": "Zaki Moudres",
+     
       "granted_at": "2026-07-22",
       "reason": "Friend"
     },
      {
       "device_id": "f6a04cac-de0e-4dd1-8c05-f52d0648a167",
-      "email": "Thecocolas1@hotmail.fr",
-      "name": "Nicolas Geai",
+   
       "granted_at": "2026-10-08",
       "reason": "Friend"
     },
     {
       "device_id": "CFCA9D6C-35DA-4DFA-ABA1-F934221485BD",
-      "email": "yann.inv@gmail.com",
-      "name": "Yann Inv",
+   
       "granted_at": "2026-11-10",
       "reason": "Friend Sound Mate"
     },
      {
       "device_id": "66621BC7-8C56-4AEB-82C7-5BDC07B904AB",
-      "email": "sebcormo@gmail.com",
-      "name": "Seb Cormo",
+
       "granted_at": "2026-10-29",
       "reason": "Sound mate"
     },
     {
       "device_id": "4584A208-1784-440C-BA82-5B0387240728",
-      "email": "aleks.kravets@icloud.com",
-      "name": "aleks.kravets",
+    
       "granted_at": "2026-07-22",
       "reason": "Beta tester"
     },
     {
       "device_id": "D540BF61-43D5-42E5-8A2C-0976DA407DD6",
-      "email": "Lukas.kientzl@icloud.com",
-      "name": "Lukas.kientzls",
+     
       "granted_at": "2026-09-15",
       "reason": "Bug Finder"
     },
      {
       "device_id": "4D28BB43-17BA-4EDD-9227-76CBE017ED45",
-      "email": "gezaszakacs19@gmail.com",
-      "name": "Géza Szakács",
+     
       "granted_at": "2026-09-15",
       "reason": "Bug Finder"
     }
    
   ],
   "_metadata": {
-    "total_users": 6,
+    "total_users": 8,
     "note": "Device IDs are retrieved via AppStore.deviceVerificationID"
   }
 }
