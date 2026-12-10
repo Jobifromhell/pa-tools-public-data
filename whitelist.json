@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-07-22T10:00:00Z",
+  "updated_at": "2026-12-10T21:30:00Z",
   "users": [
     {
       "device_id": "7EDEF1B9-393C-4419-841B-E784536B98F3",
@@ -48,11 +48,18 @@
      
       "granted_at": "2026-09-15",
       "reason": "Bug Finder"
+    },
+    {
+      "id": "OJ-3T3W-QX76",
+      "device_ids": ["96C458CB-49E4-0CCE-BDB2-0914EA5DFCE2"],
+      "apps": ["*"],
+      "granted_at": "2026-12-10",
+      "reason": "Developer - Mac (PA TOOLS desktop)"
     }
    
   ],
   "_metadata": {
-    "total_users": 8,
+    "total_users": 9,
     "note": "Device IDs are retrieved via AppStore.deviceVerificationID"
   }
 }
