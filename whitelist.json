@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-10T21:30:00Z",
+  "updated_at": "2026-12-10T23:00:00Z",
   "users": [
     {
       "device_id": "7EDEF1B9-393C-4419-841B-E784536B98F3",
@@ -55,11 +55,18 @@
       "apps": ["*"],
       "granted_at": "2026-12-10",
       "reason": "Developer - Mac (PA TOOLS desktop)"
+    },
+    {
+      "id": "OJ-J8DE-UD55",
+      "device_ids": ["457E60AA-52DC-03FE-2A4A-6A1302C84CEE"],
+      "apps": ["pa-tools"],
+      "granted_at": "2026-12-10",
+      "reason": "Friend - Mac (PA TOOLS desktop)"
     }
    
   ],
   "_metadata": {
-    "total_users": 9,
+    "total_users": 10,
     "note": "Device IDs are retrieved via AppStore.deviceVerificationID"
   }
 }
