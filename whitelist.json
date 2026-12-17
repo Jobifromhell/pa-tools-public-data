@@ -62,7 +62,13 @@
       "apps": ["pa-tools"],
       "granted_at": "2026-12-10",
       "reason": "Friend - Mac (PA TOOLS desktop)"
-    }
+    },
+    {
+  "device_ids": ["E2E73E9B-7A5E-F646-E71D-074301753F65"],
+  "apps": ["pa-tools"],
+  "granted_at": "2026-12-17",
+  "reason": "Friend - Mac (PA TOOLS desktop)"
+}
    
   ],
   "_metadata": {
