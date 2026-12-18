@@ -68,9 +68,15 @@
   "apps": ["pa-tools"],
   "granted_at": "2026-12-17",
   "reason": "Friend - Mac (PA TOOLS desktop)"
-}
-   
+   },
+   {
+  "device_ids": ["3B29B1EB-BACA-5460-BD00-33D8BF09F627"],
+  "apps": ["pa-tools"],
+  "granted_at": "2026-12-17",
+  "reason": "Friend - Mac (PA TOOLS desktop)"
+   }
   ],
+  
   "_metadata": {
     "total_users": 10,
     "note": "Device IDs are retrieved via AppStore.deviceVerificationID"
